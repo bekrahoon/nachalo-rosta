@@ -15,7 +15,7 @@ from .serializers import (
     EventJoinSerializer,
     EventLeaveSerializer,
 )
-from apps.accounts.permissions import IsOrganizerOrAdmin, IsAuthenticated
+from apps.accounts.permissions import IsOrganizerOrAdmin
 
 
 class EventViewSet(viewsets.ModelViewSet):

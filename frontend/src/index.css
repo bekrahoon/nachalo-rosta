@@ -9,24 +9,27 @@
 }
 
 @layer components {
-  .btn-primary {
-    @apply btn btn-primary;
+  /* DaisyUI классы — НЕ нужно @apply, они уже готовые */
+  /* Если хотите свои обёртки — используйте utility-классы, а не DaisyUI компоненты */
+  
+  .my-btn-primary {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-lg bg-primary text-primary-content font-medium hover:bg-primary-focus transition-colors;
   }
 
-  .btn-secondary {
-    @apply btn btn-secondary;
+  .my-btn-secondary {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-lg bg-secondary text-secondary-content font-medium hover:bg-secondary-focus transition-colors;
   }
 
-  .card-base {
-    @apply card bg-base-100 shadow-md;
+  .my-card {
+    @apply bg-base-100 shadow-md rounded-xl p-6;
   }
 
-  .input-bordered {
-    @apply input input-bordered w-full;
+  .my-input {
+    @apply w-full px-4 py-2 rounded-lg border border-base-300 bg-base-100 focus:outline-none focus:ring-2 focus:ring-primary;
   }
 
-  .label-text {
-    @apply label label-text;
+  .my-label {
+    @apply block text-sm font-medium text-base-content mb-1;
   }
 }
 
